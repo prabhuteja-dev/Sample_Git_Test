@@ -1,1 +1,1 @@
-print('Git Sample Try')
+print('Git Sample Try.')
